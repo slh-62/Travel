@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Ontario Winter Trip Itinerary (Dec 23, 2026 – Jan 3, 2027)</title>
+<style>
+  :root {
+    --primary: #1e3a2f;
+    --primary-light: #2e5244;
+    --accent: #d97706;
+    --bg: #f4f7f5;
+    --card: #ffffff;
+    --text: #1a202c;
+    --muted: #4a5568;
+    --border: #cbd5e0;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    margin: 0;
+    padding: 0;
+    line-height: 1.5;
+  }
+  header {
+    background: var(--primary);
+    color: #fff;
+    padding: 1.5rem 1.25rem;
+    text-align: center;
+  }
+  header h1 { margin: 0 0 0.35rem; font-size: 1.5rem; }
+  header p { margin: 0; font-size: 0.9rem; opacity: 0.9; }
+  nav {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    background: var(--primary-light);
+    padding: 0.6rem;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    flex-wrap: wrap;
+  }
+  nav button {
+    background: rgba(255,255,255,0.15);
+    color: #fff;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 0.9rem;
+  }
+  nav button.active, nav button:hover {
+    background: #fff;
+    color: var(--primary);
+  }
+  .container {
+    max-width: 1100px;
+    margin: 1.25rem auto;
+    padding: 0 1rem 3rem;
+  }
+  .tab-panel { display: none; }
+  .tab-panel.active { display: block; }
+  .day-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    margin-bottom: 1rem;
+    overflow: hidden;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  }
+  .day-header {
+    background: #e6efea;
+    padding: 0.75rem 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--border);
+    font-weight: 700;
+    color: var(--primary);
+  }
+  .badge {
+    background: var(--primary);
+    color: #fff;
+    padding: 0.2rem 0.6rem;
+    border-radius: 999px;
+    font-size: 0.8rem;
+  }
+  .slots {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 0.75rem;
+    padding: 1rem;
+  }
+  .slot {
+    background: #fafcfb;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 0.75rem;
+    font-size: 0.9rem;
+  }
+  .slot h4 {
+    margin: 0 0 0.4rem;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--primary-light);
+  }
+  .slot ul { margin: 0; padding-left: 1.1rem; }
+  .slot li { margin-bottom: 0.3rem; }
+  .todo-item {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 0.85rem 1rem;
+    margin-bottom: 0.6rem;
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
+  .todo-item input[type="checkbox"] {
+    width: 1.2rem;
+    height: 1.2rem;
+    margin-top: 0.2rem;
+    accent-color: var(--primary);
+  }
+  .todo-item.done span.title {
+    text-decoration: line-through;
+    color: var(--muted);
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--card);
+    border-radius: 8px;
+    overflow: hidden;
+    font-size: 0.9rem;
+  }
+  th, td {
+    padding: 0.75rem;
+    border: 1px solid var(--border);
+    text-align: left;
+    vertical-align: top;
+  }
+  th { background: var(--primary); color: #fff; }
+  tr:nth-child(even) { background: #f8faf9; }
+  .filter-bar { margin-bottom: 1rem; display: flex; gap: 0.5rem; flex-wrap: wrap; }
+  .filter-bar input, .filter-bar select {
+    padding: 0.5rem 0.75rem;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font-size: 0.9rem;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Ontario Winter Trip Itinerary</h1>
+  <p>SH &amp; DD &bull; Dec 23, 2026 – Jan 3, 2027</p>
+</header>
+
+<nav>
+  <button class="active" onclick="showTab('itinerary', this)">Daily Itinerary</button>
+  <button onclick="showTab('todo', this)">Pre-Trip To-Do</button>
+  <button onclick="showTab('bookings', this)">Flights &amp; Bookings</button>
+  <button onclick="showTab('directory', this)">Places Directory</button>
+</nav>
+
+<div class="container">
+  <!-- ITINERARY TAB -->
+  <div id="itinerary" class="tab-panel active">
+
+    <div class="day-card">
+      <div class="day-header">
+        <span>Dec 23 (Wed)</span>
+        <span class="badge">Markham (Spark by Hilton)</span>
+      </div>
+      <div class="slots">
+        <div class="slot"><h4>Morning</h4><strong>TRAVEL DAY:</strong><ul><li>Depart London Heathrow T2 at 06:00</li><li>Arrive Lisbon T1 at 08:50</li></ul></div>
+        <div class="slot"><h4>Afternoon</h4><strong>TRANSIT:</strong><ul><li>Layover in Lisbon</li><li>Depart Lisbon T1 at 17:30 to Toronto</li></ul></div>
+        <div class="slot"><h4>Evening</h4><strong>ARRIVAL & CHECK-IN:</strong><ul><li>Land YYZ T1 at 21:15</li><li>Clear customs &amp; pick up Avis car (22:15) — have printed voucher &amp; car hire excess insurance docs ready</li><li>Drive Hwy 407/404 to Spark Markham (~35 min); late check-in approved</li></ul></div>
+        <div class="slot"><h4>Backup Options &amp; Notes</h4><ul><li>Grab vegan snacks at YYZ T1 or a 24-hr grocery store near Woodbine & Hwy 7 before hotel check-in.</li></ul></div>
+      </div>
+    </div>
+    
+    <div class="day-card">
+      <div class="day-header">
+        <span>Dec 24 (Thu)</span>
+        <span class="badge">Markham (Spark by Hilton)</span>
+      </div>
+      <div class="slots">
+        <div class="slot"><h4>Morning</h4><strong>COFFEE, NATURE &amp; GIFT SHOPPING:</strong><ul><li>Breakfast at hotel</li><li>Third-wave coffee at Hatch Crafted (Markham)</li><li>Winter walk along Toogood Pond &amp; browse Main St. Unionville boutiques for Christmas presents (including for Gianni)</li></ul></div>
+        <div class="slot"><h4>Afternoon</h4><strong>GIFT SHOPPING, MUSEUM &amp; SKATING:</strong><ul><li>Finish Christmas present shopping (including for Gianni) at CF Markville or CF Fairview Mall (Ontario malls close early ~17:00–18:00 on Dec 24)</li><li>Aga Khan Museum (contemporary architecture, Islamic art &amp; winter grounds — verify Dec 24 early closing)</li><li>Ice skating at Mel Lastman Square (North York)</li></ul></div>
+        <div class="slot"><h4>Evening</h4><strong>CHRISTMAS EVE DINNER:</strong><ul><li>Graceful Vegetarian or Lotus Pond Vegetarian (Markham's renowned plant-based Chinese/dim sum — reserve ahead)</li></ul></div>
+        <div class="slot"><h4>Backup Options &amp; Notes</h4><ul><li>Backup Coffee: Platform Espresso Bar or Alchemy Coffee.</li><li>Backup Nature: Rouge National Urban Park (vista trail walk).</li><li>Gift Backup: Almost all Ontario retail closes Dec 25; Pacific Mall (Markham) stays open 365 days/year.</li></ul></div>
+      </div>
+    </div>
+    
+    <div class="day-card">
+      <div class="day-header">
+        <span>Dec 25 (Fri)</span>
+        <span class="badge">Markham (Spark by Hilton)</span>
+      </div>
+      <div class="slots">
+        <div class="slot"><h4>Morning</h4><strong>CHRISTMAS MORNING & NATURE:</strong><ul><li>Slow hotel breakfast</li><li>Crisp morning nature walk through Milne Dam Conservation Park or Pomona Mills Park</li></ul></div>
+        <div class="slot"><h4>Afternoon</h4><strong>AFTERNOON AT MUM'S:</strong><ul><li>Head to Mum's place in the afternoon for family time and Christmas Day dinner</li></ul></div>
+        <div class="slot"><h4>Evening</h4><strong>CHRISTMAS DINNER & LIGHTS:</strong><ul><li>Dinner at Mum's place</li><li>Evening drive past Cavalcade of Lights at Nathan Phillips Square (lights stay on all night)</li></ul></div>
+        <div class="slot"><h4>Backup Options &amp; Notes</h4><ul><li>Most museums and shops are closed Dec 25; Markham's Hwy 7 vegetarian Chinese spots stay open if needed.</li><li>Emergency Gift Backup: Pacific Mall (4300 Steeles Ave E, Markham) is open Dec 25 (11:00–20:00).</li></ul></div>
+      </div>
+    </div>
+    
+    <div class="day-card">
+      <div class="day-header">
+        <span>Dec 26 (Sat)</span>
+        <span class="badge">Markham (Spark by Hilton)</span>
+      </div>
+      <div class="slots">
+        <div class="slot"><h4>Morning</h4><strong>THIRD-WAVE COFFEE:</strong><ul><li>Pour-over & espresso at De Mello Coffee (North York) or Rustle & Still</li></ul></div>
+        <div class="slot"><h4>Afternoon</h4><strong>MEET CRAIG & ART/NATURE:</strong><ul><li>Meet stepbrother Craig (Boxing Day)</li><li>Pair with McMichael Canadian Art Collection (Kleinburg — Group of Seven art set on wooded winter trails, open Dec 26) or skating at Mel Lastman Square</li></ul></div>
+        <div class="slot"><h4>Evening</h4><strong>BOXING DAY DINNER:</strong><ul><li>Planta Queen (North York / Yorkville — upscale 100% plant-based Asian) or casual Markham vegan spot with Craig</li></ul></div>
+        <div class="slot"><h4>Backup Options &amp; Notes</h4><ul><li>Backup Museums: Royal Ontario Museum (ROM) or Gardiner Museum (reopen Dec 26).</li><li>Avoid Yorkdale/Eaton Centre traffic.</li></ul></div>
+      </div>
+    </div>
+    
+    <div class="day-card">
+      <div class="day-header">
+        <span>Dec 27 (Sun)</span>
+        <span class="badge">Markham (Spark by Hilton)</span>
+      </div>
+      <div class="slots">
+        <div class="slot"><h4>Morning</h4><strong>BREAKFAST WITH STACYANN:</strong><ul><li>Meet Stacyann for vegan breakfast in Markham: try Chi's Congee & Noodle (vegan dim sum/congee), Lotus Pond, or Cafe N One (Markham)</li></ul></div>
+        <div class="slot"><h4>Afternoon</h4><strong>NATURE & CONTEMPORARY ART:</strong><ul><li>Evergreen Brick Works (Don Valley nature trails, winter market & skating) + MOCA Toronto (contemporary art)</li></ul></div>
+        <div class="slot"><h4>Evening</h4><strong>DISTILLERY & LIVE JAZZ:</strong><ul><li>Stroll Distillery District Winter Village (Victorian industrial architecture)</li><li>Vegan dinner at Fresh Kitchen + Juice Bar, followed by live jazz at The Rex Hotel or Drom Taberna</li></ul></div>
+        <div class="slot"><h4>Backup Options &amp; Notes</h4><ul><li>Backup Markham Breakfast: Zen Gardens (Hwy 7) or Organic Press / Hatch Crafted for coffee & vegan pastries.</li></ul></div>
+      </div>
+    </div>
+    
+    <div class="day-card">
+      <div class="day-header">
+        <span>Dec 28 (Mon)</span>
+        <span class="badge">Downtown Toronto (Chelsea Hotel)</span>
+      </div>
+      <div class="slots">
+        <div class="slot"><h4>Morning</h4><strong>CHECKOUT & COFFEE:</strong><ul><li>Check out of Spark Markham by 11:00</li><li>Specialty coffee at Sam James Coffee Bar or Fahrenheit Coffee</li></ul></div>
+        <div class="slot"><h4>Afternoon</h4><strong>CHECK-IN & FINE ART:</strong><ul><li>Park car at Chelsea Hotel (leave parked 48 hrs; walk/TTC)</li><li>Check in at 15:00</li><li>Visit Art Gallery of Ontario (AGO — fine art & Frank Gehry architecture)</li></ul></div>
+        <div class="slot"><h4>Evening</h4><strong>VEGAN DINING & JAZZ CLUB:</strong><ul><li>Dinner at Gia (plant-forward Italian, Michelin-recommended) or Saigon Lotus (100% vegan Vietnamese in Kensington)</li><li>Live jazz at Reservoir Lounge or Jazz Bistro (3-min walk from Chelsea)</li></ul></div>
+        <div class="slot"><h4>Backup Options &amp; Notes</h4><ul><li>Backup Museums: Bata Shoe Museum or Aga Khan Museum (if missed Dec 24).</li><li>Backup Walk: Queen's Park & Philosopher's Walk.</li></ul></div>
+      </div>
+    </div>
+    
+    <div class="day-card">
+      <div class="day-header">
+        <span>Dec 29 (Tue)</span>
+        <span class="badge">Downtown Toronto (Chelsea Hotel)</span>
+      </div>
+      <div class="slots">
+        <div class="slot"><h4>Morning</h4><strong>BREAKFAST WITH MUM, COFFEE &amp; MARKETS:</strong><ul><li>See Mum for breakfast or lunch (confirm time ahead)</li><li>Neo Coffee Bar or Jimmy's Coffee</li><li>Browse St. Lawrence Market &amp; Kensington Market</li><li>Harbourfront boardwalk walk by Lake Ontario</li></ul></div>
+        <div class="slot"><h4>Afternoon</h4><strong>LUNCH WITH MUM (IF NOT BREAKFAST), ICONS &amp; SKATING:</strong><ul><li>Lunch with Mum if not meeting for breakfast</li><li>Ice skating at Nathan Phillips Square under the Toronto sign</li><li>Casa Loma (historic castle holiday tour) or CN Tower views</li></ul></div>
+        <div class="slot"><h4>Evening</h4><strong>PLANT-BASED & LATE JAZZ:</strong><ul><li>Tenon Vegan Sushi or Hawker (vegan tasting menu in Kensington)</li><li>Late-night jazz sets at The Emmet Ray or Grossman's Tavern</li></ul></div>
+        <div class="slot"><h4>Backup Options &amp; Notes</h4><ul><li>Backup Nature Walk: High Park winter trails or Toronto Island ferry & snowy island walk.</li></ul></div>
+      </div>
+    </div>
+    
+    <div class="day-card">
+      <div class="day-header">
+        <span>Dec 30 (Wed)</span>
+        <span class="badge">London, ON (Staying with Friend)</span>
+      </div>
+      <div class="slots">
+        <div class="slot"><h4>Morning</h4><strong>DOWNTOWN FAREWELL:</strong><ul><li>Check out of Chelsea Hotel by 11:00</li><li>Road-trip coffee & vegan treats at Bunner's Bakeshop or Tori's Bakeshop (100% vegan)</li></ul></div>
+        <div class="slot"><h4>Afternoon</h4><strong>DRIVE TO LONDON & MUSEUM:</strong><ul><li>Drive Hwy 401 West (~2 hrs 15 min) to friend's place in London</li><li>Afternoon visit to Museum London (regional fine art & history at the Forks of the Thames) + riverside walk</li></ul></div>
+        <div class="slot"><h4>Evening</h4><strong>LONDON VEGAN & JAZZ:</strong><ul><li>Dinner at Plant Matter Kitchen (Wortley Village — 100% organic vegan flagship)</li><li>Live jazz/blues at Richmond Tavern or Poacher's Arms</li></ul></div>
+        <div class="slot"><h4>Backup Options &amp; Notes</h4><ul><li>Backup London Coffee: Locomotive Espresso or Reset Social Cafe.</li><li>Backup History: Banting House National Historic Site.</li></ul></div>
+      </div>
+    </div>
+    
+    <div class="day-card">
+      <div class="day-header">
+        <span>Dec 31 (Thu)</span>
+        <span class="badge">London, ON (Staying with Friend)</span>
+      </div>
+      <div class="slots">
+        <div class="slot"><h4>Morning</h4><strong>SKI DAY #1:</strong><ul><li>Morning downhill skiing at Boler Mountain (Byron, 15 min from downtown; opens ~09:00)</li></ul></div>
+        <div class="slot"><h4>Afternoon</h4><strong>APRÈS-SKI & WORTLEY WALK:</strong><ul><li>Coffee & warm-up at Black Walnut Bakery Cafe or Sidetrack: A Wortley Cafe</li><li>Walk through historic Wortley Village & Greenway Park river trail</li></ul></div>
+        <div class="slot"><h4>Evening</h4><strong>NEW YEAR'S EVE:</strong><ul><li>NYE vegan dinner at Odd Burger / Globally Local (London's famous vegan fast-food birthplace!) or Zen Gardens London</li><li>NYE fireworks & live music at Victoria Park</li></ul></div>
+        <div class="slot"><h4>Backup Options &amp; Notes</h4><ul><li>Backup NYE Dinner: Book a multi-course vegan NYE menu at The Root Cellar (Old East Village).</li></ul></div>
+      </div>
+    </div>
+    
+    <div class="day-card">
+      <div class="day-header">
+        <span>Jan 1 (Fri)</span>
+        <span class="badge">London, ON (Staying with Friend)</span>
+      </div>
+      <div class="slots">
+        <div class="slot"><h4>Morning</h4><strong>SKI DAY #2 (OPTIONAL) OR NATURE:</strong><ul><li>Morning ski session at Boler Mountain (verify Jan 1 holiday hours) OR crisp winter nature walk in Springbank Park / Medway Valley Heritage Forest</li></ul></div>
+        <div class="slot"><h4>Afternoon</h4><strong>CULTURE & HERITAGE:</strong><ul><li>Eldon House (London's oldest residence & gardens, verify Jan 1 hours) or 100 Kellogg Lane (historic factory turned cultural hub)</li></ul></div>
+        <div class="slot"><h4>Evening</h4><strong>INTERNATIONAL VEGAN FEAST:</strong><ul><li>TG's Addis Ababa (authentic Ethiopian with large vegan sharing platters) or Massey's Fine Indian Cuisine</li></ul></div>
+        <div class="slot"><h4>Backup Options &amp; Notes</h4><ul><li>If skipping skiing Jan 1, do twilight skiing on Jan 2 or enjoy a slower New Year's Day nature hike at Westminster Ponds.</li></ul></div>
+      </div>
+    </div>
+    
+    <div class="day-card">
+      <div class="day-header">
+        <span>Jan 2 (Sat)</span>
+        <span class="badge">London, ON (Staying with Friend)</span>
+      </div>
+      <div class="slots">
+        <div class="slot"><h4>Morning</h4><strong>SKI DAY #3:</strong><ul><li>Final morning ski session at Boler Mountain; pack ski gear afterward</li></ul></div>
+        <div class="slot"><h4>Afternoon</h4><strong>MARKETS, COFFEE & NATURE:</strong><ul><li>Covent Garden Market (downtown artisan & farmers' market)</li><li>Third-wave coffee at Hasbeans or Fire Roasted Coffee Co.</li><li>Afternoon walk in Gibbons Park</li></ul></div>
+        <div class="slot"><h4>Evening</h4><strong>FINAL NIGHT OUT:</strong><ul><li>Dinner at Plant Matter Kitchen or Under the Volcano (vegan Mexican options)</li><li>Live music/jazz at Aeolian Hall (check Jan 2 concert schedule)</li></ul></div>
+        <div class="slot"><h4>Backup Options &amp; Notes</h4><ul><li>Backup Museum: Museum of Ontario Archaeology (Indigenous history) or Fanshawe Conservation Area winter trail.</li></ul></div>
+      </div>
+    </div>
+    
+    <div class="day-card">
+      <div class="day-header">
+        <span>Jan 3 (Sun)</span>
+        <span class="badge">Departure (YYZ → LIS → LHR)</span>
+      </div>
+      <div class="slots">
+        <div class="slot"><h4>Morning</h4><strong>08:30 DEPART LONDON &amp; VISIT DAVE PEACOCK:</strong><ul><li>Drive Hwy 401/403 East (~1 hr 45 min)</li><li>Late morning (~10:15) until just before 15:00: Visit with Dave Peacock (confirm location &amp; whether this replaces the Oakville friend stop)</li></ul></div>
+        <div class="slot"><h4>Afternoon</h4><strong>DAVE PEACOCK &amp; COFFEE WITH MUM:</strong><ul><li>Continue visit with Dave Peacock until just before 15:00</li><li>~13:00: Quick lunchtime coffee with Mum before heading off to Pearson (confirm meetup spot—overlaps with the Dave Peacock window)</li><li>Drive to Pearson Airport (allow ~35–45 min from downtown Toronto; leave earlier if targeting the 14:45 Avis return)</li></ul></div>
+        <div class="slot"><h4>Evening</h4><strong>FLIGHT HOME:</strong><ul><li>Scheduled Avis car return: 14:45 (tight/late if leaving Dave just before 15:00)</li><li>Check in at YYZ T1 (deadline 16:25)</li><li>Depart YYZ T1 at 17:25 (lands LIS Jan 4 at 05:45 → LHR T2 at 21:35)</li></ul></div>
+        <div class="slot"><h4>Backup Options &amp; Notes</h4><ul><li>No skiing on Jan 3.</li><li><strong>Timing check:</strong> Leaving just before 15:00 misses the 14:45 Avis return and leaves minimal buffer before the 16:25 YYZ T1 check-in deadline (if driving ~35–45 min). Confirm Dave's proximity to Pearson &amp; how the ~13:00 coffee with Mum fits in; use Hwy 407 ETR if QEW/Gardiner has winter delays.</li></ul></div>
+      </div>
+    </div>
+    
+  </div>
+
+  <!-- TO-DO TAB -->
+  <div id="todo" class="tab-panel">
+    <p><em>Check items off as you prepare (saved automatically in your browser).</em></p>
+
+    <label class="todo-item" id="todo-row-0">
+      <input type="checkbox" onchange="toggleTodo(0, this.checked)" id="chk-0">
+      <div>
+        <span class="title"><strong>[Travel & Tech] Sort out travel & winter sports medical insurance</strong></span> &mdash; <small><em>Target: Before Dec 18</em></small><br>
+        <small style="color:#4a5568;">Ensure policy covers downhill skiing at Boler Mountain (Dec 31 – Jan 2).</small>
+      </div>
+    </label>
+    
+    <label class="todo-item" id="todo-row-1">
+      <input type="checkbox" onchange="toggleTodo(1, this.checked)" id="chk-1">
+      <div>
+        <span class="title"><strong>[Travel & Tech] Set up Canadian data roaming or eSIM</strong></span> &mdash; <small><em>Target: Before Dec 22</em></small><br>
+        <small style="color:#4a5568;">Activate eSIM/roaming pass before landing at YYZ on Dec 23 at 21:15.</small>
+      </div>
+    </label>
+    
+    <label class="todo-item" id="todo-row-2">
+      <input type="checkbox" onchange="toggleTodo(2, this.checked)" id="chk-2">
+      <div>
+        <span class="title"><strong>[Travel & Tech] Review TAP Air Portugal baggage allowance</strong></span> &mdash; <small><em>Target: Before Dec 20</em></small><br>
+        <small style="color:#4a5568;">Both tickets (SH &amp; DD) show 0PC checked bags (1x 10kg carry-on included). Add checked bags/ski gear online if needed.</small>
+      </div>
+    </label>
+    
+    <label class="todo-item" id="todo-row-3">
+      <input type="checkbox" onchange="toggleTodo(3, this.checked)" id="chk-3">
+      <div>
+        <span class="title"><strong>[Travel & Tech] Print & save offline copies of all confirmations</strong></span> &mdash; <small><em>Target: Before Dec 22</em></small><br>
+        <small style="color:#4a5568;">Avios explicitly requires a printed copy of the car hire voucher at Pearson Avis.</small>
+      </div>
+    </label>
+    
+    <label class="todo-item" id="todo-row-4">
+      <input type="checkbox" onchange="toggleTodo(4, this.checked)" id="chk-4">
+      <div>
+        <span class="title"><strong>[Meetups & Family] Confirm Christmas afternoon/dinner arrival time with Mum</strong></span> &mdash; <small><em>Target: Before Dec 20</em></small><br>
+        <small style="color:#4a5568;">Scheduled for Friday, Dec 25 afternoon & dinner at Mum's place.</small>
+      </div>
+    </label>
+    
+    <label class="todo-item" id="todo-row-5">
+      <input type="checkbox" onchange="toggleTodo(5, this.checked)" id="chk-5">
+      <div>
+        <span class="title"><strong>[Meetups & Family] Finalize meetup time & location with stepbrother Craig</strong></span> &mdash; <small><em>Target: Before Dec 22</em></small><br>
+        <small style="color:#4a5568;">Scheduled for Boxing Day (Saturday, Dec 26) in Markham / North York.</small>
+      </div>
+    </label>
+    
+    <label class="todo-item" id="todo-row-6">
+      <input type="checkbox" onchange="toggleTodo(6, this.checked)" id="chk-6">
+      <div>
+        <span class="title"><strong>[Meetups & Family] Lock in vegan breakfast spot & time with Stacyann on Dec 27</strong></span> &mdash; <small><em>Target: Before Dec 23</em></small><br>
+        <small style="color:#4a5568;">Markham options: Chi's Congee & Noodle, Lotus Pond Vegetarian, or Cafe N One.</small>
+      </div>
+    </label>
+    
+    <label class="todo-item" id="todo-row-7">
+      <input type="checkbox" onchange="toggleTodo(7, this.checked)" id="chk-7">
+      <div>
+        <span class="title"><strong>[Meetups & Family] Confirm London stay details &amp; Jan 3 stopovers (Dave Peacock &amp; Mum)</strong></span> &mdash; <small><em>Target: Before Dec 26</em></small><br>
+        <small style="color:#4a5568;">London host (Dec 30–Jan 3); Jan 3 plan: Dave Peacock (late morning to just before 15:00) &amp; quick lunchtime coffee with Mum (~13:00). Double-check timing against the 14:45 Avis return &amp; 16:25 YYZ T1 check-in deadline.</small>
+      </div>
+    </label>
+    
+    <label class="todo-item" id="todo-row-8">
+      <input type="checkbox" onchange="toggleTodo(8, this.checked)" id="chk-8">
+      <div>
+        <span class="title"><strong>[Bookings & Passes] Book Boler Mountain lift tickets & rentals (Dec 31, Jan 1, Jan 2)</strong></span> &mdash; <small><em>Target: Before Dec 26</em></small><br>
+        <small style="color:#4a5568;">Check holiday hours for New Year's Eve (Dec 31) and New Year's Day (Jan 1).</small>
+      </div>
+    </label>
+    
+    <label class="todo-item" id="todo-row-9">
+      <input type="checkbox" onchange="toggleTodo(9, this.checked)" id="chk-9">
+      <div>
+        <span class="title"><strong>[Bookings & Passes] Reserve NYE vegan dinner (Dec 31) & Toronto Jazz Club (Dec 28–29)</strong></span> &mdash; <small><em>Target: Before Dec 23</em></small><br>
+        <small style="color:#4a5568;">Book Plant Matter Kitchen / Root Cellar (London) and Jazz Bistro / Reservoir Lounge (Toronto).</small>
+      </div>
+    </label>
+    
+    <label class="todo-item" id="todo-row-10">
+      <input type="checkbox" onchange="toggleTodo(10, this.checked)" id="chk-10">
+      <div>
+        <span class="title"><strong>[Travel &amp; Tech] Arrange car rental insurance / excess waiver (Avis)</strong></span> &mdash; <small><em>Target: Before Dec 20</em></small><br>
+        <small style="color:#4a5568;">Avis includes CDW with $500 CAD excess. Check if your credit card covers Canadian rentals, or buy UK Worldwide/North America Car Hire Excess Insurance (covers $500 excess + winter glass/tyres/undercarriage). Verify Ontario third-party liability (SLI) and bring proof to YYZ.</small>
+      </div>
+    </label>
+    
+    <label class="todo-item" id="todo-row-11">
+      <input type="checkbox" onchange="toggleTodo(11, this.checked)" id="chk-11">
+      <div>
+        <span class="title"><strong>[Christmas &amp; Gifts] Buy &amp; pack UK Christmas presents (including for Gianni)</strong></span> &mdash; <small><em>Target: Before Dec 21</em></small><br>
+        <small style="color:#4a5568;">Pick up lightweight/UK-specific gifts (for Gianni, Mum, Craig, Stacyann, London host) before flying. TAP booking currently has 0PC checked bags (1x 10kg carry-on only)—keep gifts compact/liquid-free or add a checked bag; save bulky gifts for Dec 24 in Markham.</small>
+      </div>
+    </label>
+    
+    <label class="todo-item" id="todo-row-12">
+      <input type="checkbox" onchange="toggleTodo(12, this.checked)" id="chk-12">
+      <div>
+        <span class="title"><strong>[Christmas &amp; Gifts] Finalize Dec 24 Christmas Eve gift shopping list (including for Gianni)</strong></span> &mdash; <small><em>Target: Before Dec 23</em></small><br>
+        <small style="color:#4a5568;">Prepare gift ideas/sizes for Gianni &amp; family to buy Dec 24 morning/early afternoon at Main St. Unionville, CF Markville, or CF Fairview Mall before Ontario malls close early (~17:00–18:00).</small>
+      </div>
+    </label>
+    
+    <label class="todo-item" id="todo-row-13">
+      <input type="checkbox" onchange="toggleTodo(13, this.checked)" id="chk-13">
+      <div>
+        <span class="title"><strong>[Meetups &amp; Family] Confirm meetup times &amp; spots with Mum (Dec 29 &amp; Jan 3)</strong></span> &mdash; <small><em>Target: Before Dec 27</em></small><br>
+        <small style="color:#4a5568;">Tuesday, Dec 29 (breakfast or lunch downtown) and Sunday, Jan 3 (~13:00 quick lunchtime coffee before heading to Pearson).</small>
+      </div>
+    </label>
+    
+  </div>
+
+  <!-- BOOKINGS TAB -->
+  <div id="bookings" class="tab-panel">
+    <table>
+      <thead>
+        <tr><th>Category</th><th>Provider / Property</th><th>Reference</th><th>Dates &amp; Times</th><th>Location</th><th>Notes</th></tr>
+      </thead>
+      <tbody>
+<tr><td>Outbound Flight (SH)</td><td>TAP Air Portugal</td><td><em>Kept offline</em></td><td>Dec 23, 2026:<br>• LHR T2 06:00 → LIS T1 08:50<br>• LIS T1 17:30 → YYZ T1 21:15</td><td>Toronto Pearson Intl (YYZ)<br>Terminal 1</td><td>Passenger: SH (ADT)<br>Class: Discount A | 1x 10kg carry-on (0PC checked)</td></tr><tr><td>Outbound Flight (DD)</td><td>TAP Air Portugal</td><td><em>Kept offline</em></td><td>Dec 23, 2026:<br>• LHR T2 06:00 → LIS T1 08:50<br>• LIS T1 17:30 → YYZ T1 21:15</td><td>Toronto Pearson Intl (YYZ)<br>Terminal 1</td><td>Passenger: DD (ADT)<br>Class: Discount A | 1x 10kg carry-on (0PC checked)</td></tr><tr><td>Rental Car</td><td>Avis (via Avios Group)</td><td><em>Kept offline</em></td><td>Pick-up: Dec 23, 2026 at 22:15<br>Drop-off: Jan 3, 2027 at ~14:45</td><td>5990 Airport Rd, Mississauga, ON L5P 1B2<br>Tel: +1 905-676-1100</td><td>Group C (Toyota Corolla or similar); CDW ($500 CAD excess); Additional driver included. PRINT VOUCHER.<br><strong>ACTION:</strong> Arrange UK Car Hire Excess Insurance (or confirm credit card coverage) before Dec 20 for winter driving (glass/tyres/$500 excess) &amp; verify SLI.</td></tr><tr><td>Accommodation 1 (5 Nights)</td><td>Spark by Hilton Toronto Markham</td><td><em>Kept offline</em></td><td>Check-in: Wed Dec 23, 2026 (15:00; late arrival 23:00–24:00 approved)<br>Check-out: Mon Dec 28, 2026 (11:00)</td><td>8330 Woodbine Ave, Markham, ON L3R 2N8<br>Tel: +1 905-477-6077</td><td>2 Adults, 1 King Room; Breakfast included; Non-refundable.</td></tr><tr><td>Accommodation 2 (2 Nights)</td><td>Chelsea Hotel, Toronto</td><td><em>Kept offline</em></td><td>Check-in: Mon Dec 28, 2026 (15:00)<br>Check-out: Wed Dec 30, 2026 (11:00)</td><td>22 Elm St, Toronto, ON M5G 1G7</td><td>2 Guests, Standard 1 Queen; Breakfast for up to 2 adults listed on Aeroplan summary.</td></tr><tr><td>Accommodation 3 (4 Nights)</td><td>Friend's Place (London, ON)</td><td>Private Stay</td><td>Check-in: Wed Dec 30, 2026<br>Check-out: Sun Jan 3, 2027 (~08:30)</td><td>London, Ontario</td><td>Staying with friend for 4 nights; ~15–20 min drive to Boler Mountain.</td></tr><tr><td>Return Flight (SH &amp; DD)</td><td>TAP Air Portugal</td><td><em>Kept offline</em></td><td>Jan 3, 2027:<br>• YYZ T1 17:25 (last check-in 16:25) → LIS T1 05:45 (Jan 4)<br>• LIS T1 18:45 → LHR T2 21:35 (Jan 4)</td><td>Toronto Pearson Intl (YYZ)<br>Terminal 1</td><td>Target airport arrival by 14:45 to return Avis rental car comfortably.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- DIRECTORY TAB -->
+  <div id="directory" class="tab-panel">
+    <div class="filter-bar">
+      <input type="text" id="dirSearch" onkeyup="filterDir()" placeholder="Search places, vegan, jazz, coffee...">
+      <select id="regionFilter" onchange="filterDir()">
+        <option value="">All Regions</option>
+        <option value="Markham / North York">Markham / North York</option>
+        <option value="Downtown Toronto">Downtown Toronto</option>
+        <option value="London & Oakville">London &amp; Oakville</option>
+      </select>
+    </div>
+    <table id="dirTable">
+      <thead>
+        <tr><th>Region</th><th>Category</th><th>Name</th><th>Specialty / Vibe</th><th>Location &amp; Tips</th></tr>
+      </thead>
+      <tbody>
+<tr><td>Markham / North York</td><td>Vegan / Asian</td><td>Graceful Vegetarian</td><td>100% vegetarian/vegan Chinese dim sum & mains</td><td>Hwy 7 & Leslie, Markham — open on Christmas Day</td></tr><tr><td>Markham / North York</td><td>Vegan / Asian</td><td>Lotus Pond Vegetarian</td><td>Traditional Buddhist vegetarian & mock-meat classics</td><td>Woodbine & Steeles, Markham — close to Spark Hotel; great for Dec 27 breakfast</td></tr><tr><td>Markham / North York</td><td>Vegan / Breakfast</td><td>Chi's Congee & Noodle</td><td>Classic Cantonese breakfast congee, rice rolls & vegan options</td><td>Markham — strong candidate for Dec 27 vegan breakfast with Stacyann</td></tr><tr><td>Markham / North York</td><td>Third-Wave Coffee</td><td>Hatch Crafted</td><td>Local Markham specialty micro-roaster & pour-over bar</td><td>14th Ave, Markham</td></tr><tr><td>Markham / North York</td><td>Museum / Architecture</td><td>Aga Khan Museum</td><td>Islamic art, contemporary architecture & winter gardens</td><td>Wynford Dr, North York (20 min south of Markham)</td></tr><tr><td>Markham / North York</td><td>Museum / Nature</td><td>McMichael Canadian Art Collection</td><td>Group of Seven & Indigenous art set on wooded winter trails</td><td>Kleinburg (25 min west of Markham) — open Dec 26</td></tr><tr><td>Markham / North York</td><td>Nature Walk</td><td>Toogood Pond & Main St. Unionville</td><td>Scenic frozen pond loop trail & historic village lights</td><td>Unionville, Markham (10 min from Spark Hotel)</td></tr><tr><td>Markham / North York</td><td>Tourist / Skating</td><td>Mel Lastman Square</td><td>Outdoor skating rink with skate rentals & holiday lights</td><td>5100 Yonge St, North York Centre</td></tr><tr><td>Downtown Toronto</td><td>100% Vegan</td><td>Planta Queen / Planta Yorkville</td><td>Upscale 100% plant-based sushi & pan-Asian dining</td><td>Queen St W & Yorkville — book ahead</td></tr><tr><td>Downtown Toronto</td><td>100% Vegan</td><td>Gia</td><td>Michelin-recommended plant-forward Italian</td><td>Dundas St W (Trinity-Bellwoods)</td></tr><tr><td>Downtown Toronto</td><td>100% Vegan</td><td>Saigon Lotus</td><td>Cozy, 100% vegan Vietnamese pho, vermicelli & banh mi</td><td>St Andrew St, Kensington Market</td></tr><tr><td>Downtown Toronto</td><td>Vegan Bakery</td><td>Bunner's Bakeshop</td><td>100% vegan & gluten-free cinnamon buns, cookies & coffee</td><td>Kensington Market</td></tr><tr><td>Downtown Toronto</td><td>Third-Wave Coffee</td><td>Sam James Coffee Bar / Neo Coffee Bar</td><td>Iconic indie espresso (Sam James) & Japanese roll cakes/latte art (Neo)</td><td>Downtown Core / King St / Frederick St</td></tr><tr><td>Downtown Toronto</td><td>Live Jazz</td><td>The Rex Hotel Jazz & Blues Bar</td><td>Classic Toronto jazz institution with nightly sets</td><td>194 Queen St W (15 min walk from Chelsea Hotel)</td></tr><tr><td>Downtown Toronto</td><td>Live Jazz</td><td>Jazz Bistro</td><td>Multi-level red-velvet jazz supper club</td><td>251 Victoria St (3 min walk from Chelsea Hotel)</td></tr><tr><td>Downtown Toronto</td><td>Live Jazz</td><td>Reservoir Lounge</td><td>Underground speakeasy with live swing, jazz & cocktails</td><td>52 Wellington St E (near St. Lawrence Market)</td></tr><tr><td>Downtown Toronto</td><td>Museum</td><td>Art Gallery of Ontario (AGO)</td><td>Fine art, Canadian & Indigenous works, Frank Gehry design</td><td>317 Dundas St W (15 min walk from Chelsea Hotel)</td></tr><tr><td>Downtown Toronto</td><td>Museum</td><td>MOCA Toronto</td><td>Contemporary art in a converted industrial tower</td><td>158 Sterling Rd (Junction Triangle)</td></tr><tr><td>Downtown Toronto</td><td>Nature Walk</td><td>Evergreen Brick Works</td><td>Don Valley nature trails, winter market & outdoor skating</td><td>550 Bayview Ave (Don Valley)</td></tr><tr><td>London & Oakville</td><td>100% Vegan</td><td>Plant Matter Kitchen</td><td>Flagship 100% organic, scratch-made vegan restaurant</td><td>162 Wortley Rd, Wortley Village, London</td></tr><tr><td>London & Oakville</td><td>100% Vegan</td><td>Odd Burger (Globally Local)</td><td>Original flagship of Canada's 24/7 vegan fast-food chain</td><td>Dundas St / Wellington Rd, London</td></tr><tr><td>London & Oakville</td><td>International Vegan</td><td>TG's Addis Ababa</td><td>Authentic Ethiopian with generous vegan sharing platters</td><td>465 Dundas St, Old East Village, London</td></tr><tr><td>London & Oakville</td><td>Third-Wave Coffee</td><td>Locomotive Espresso / Black Walnut</td><td>Design-forward indie coffee (Locomotive) & Wortley cafe (Black Walnut)</td><td>Downtown London & Wortley Village</td></tr><tr><td>London & Oakville</td><td>Museum</td><td>Museum London</td><td>Regional fine art & local history at the Forks of the Thames</td><td>421 Ridout St N, Downtown London</td></tr><tr><td>London & Oakville</td><td>Nature Walk</td><td>Springbank Park / Medway Valley</td><td>Thames River paved winter trails & wooded heritage forest</td><td>West / North London</td></tr><tr><td>London & Oakville</td><td>Skiing</td><td>Boler Mountain</td><td>Downhill skiing & snowboarding (day & twilight lighting)</td><td>689 Griffith St, Byron, London (15 min from downtown)</td></tr><tr><td>London & Oakville</td><td>Oakville Stopover</td><td>Tribeca Coffee Co. / Kerr Street Cafe</td><td>Great specialty coffee & brunch spots near Oakville Harbour</td><td>Downtown Oakville / Kerr Village (Jan 3 morning stop)</td></tr><tr><td>Markham / North York</td><td>Christmas Shopping</td><td>CF Markville</td><td>Major Markham indoor mall with fashion, electronics, beauty &amp; gift shops</td><td>5000 Hwy 7, Markham (~10 min from Spark Hotel) — Dec 24 gift shopping (closes early ~17:00–18:00)</td></tr><tr><td>Markham / North York</td><td>Christmas Shopping</td><td>CF Fairview Mall</td><td>2-level North York mall with major brands &amp; gift stores</td><td>1800 Sheppard Ave E, North York — easy Dec 24 stop off Hwy 404 en route to Aga Khan Museum</td></tr><tr><td>Markham / North York</td><td>Christmas Shopping</td><td>Pacific Mall</td><td>300+ independent specialty shops, electronics &amp; unique gifts</td><td>4300 Steeles Ave E, Markham — open 365 days/year (Dec 25 emergency gift backup)</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<script>
+function showTab(id, btn) {
+  document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('nav button').forEach(b => b.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  btn.classList.add('active');
+}
+function toggleTodo(idx, checked) {
+  const row = document.getElementById('todo-row-' + idx);
+  if (checked) row.classList.add('done'); else row.classList.remove('done');
+  try { localStorage.setItem('ontario_todo_' + idx, checked ? '1' : '0'); } catch(e) {}
+}
+window.addEventListener('DOMContentLoaded', () => {
+  for (let i = 0; i < 20; i++) {
+    try {
+      if (localStorage.getItem('ontario_todo_' + i) === '1') {
+        const chk = document.getElementById('chk-' + i);
+        if (chk) { chk.checked = true; toggleTodo(i, true); }
+      }
+    } catch(e) {}
+  }
+});
+function filterDir() {
+  const q = document.getElementById('dirSearch').value.toLowerCase();
+  const reg = document.getElementById('regionFilter').value;
+  const rows = document.querySelectorAll('#dirTable tbody tr');
+  rows.forEach(r => {
+    const text = r.innerText.toLowerCase();
+    const rowReg = r.cells[0].innerText;
+    const matchText = text.includes(q);
+    const matchReg = !reg || rowReg === reg;
+    r.style.display = (matchText && matchReg) ? '' : 'none';
+  });
+}
+</script>
+</body>
+</html>
